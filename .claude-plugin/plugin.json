@@ -1,0 +1,8 @@
+{
+  "name": "hook-debugger",
+  "description": "Debug plugin that intercepts and logs all Claude Code hook events to stderr",
+  "version": "1.0.0",
+  "author": {
+    "name": "Debug Tools"
+  }
+}
